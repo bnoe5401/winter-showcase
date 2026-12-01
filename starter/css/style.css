@@ -69,6 +69,7 @@ main > section {
 .tile {
   background-color: #FFFFFF;
   border: 2px solid #1F3864;
+  margin: 0;
 }
 
 .tile img {
@@ -195,6 +196,11 @@ body {
 
 /* G1: Gallery grid */
 
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
 
 /* ==========================================================
    STRETCH (only after everything above is done and pushed)
@@ -202,6 +208,12 @@ body {
 
 /* S1: Responsive gallery */
 
+.gallery-grid {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
 
 /* S2: Growing cards */
 
+  .card {
+    flex-grow: 1 1 260px;
+  }
