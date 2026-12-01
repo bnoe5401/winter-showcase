@@ -43,10 +43,13 @@ main > section {
 
 .card {
   background-color: #FFFFFF;
+  
+
 }
 
 .card h3 {
   margin-top: 0;
+
 }
 
 .maker {
@@ -99,21 +102,62 @@ main > section {
 
 /* R1: Reset and page edges */
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
 
 /* R2: Project cards (box model) */
 
+.card {
+  width: 280px;
+  padding: 20px;
+  border: 3px solid #1F3864;
+}
 
 /* R3: Scrolling schedule (overflow) */
 
+.schedule-box {
+  height: 200px;
+  overflow-y: auto;
+  padding-right: 20px;
+  padding-left: 20px;
+}
 
 /* R4: Floated poster (float) */
 
+.poster .about {
+  float: right;
+  margin-left: 24px;
+  margin-right: 16px;
+}
 
 /* R5: Winner badge (position) */
 
+.card  {
+  position: relative;
+  top: 12px;
+  right: 12px;
+}
+
+.badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
 
 /* R6: Sticky header (position) */
 
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
 
 /* ==========================================================
    PART 2: FLEXBOX
